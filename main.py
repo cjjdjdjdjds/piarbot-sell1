@@ -17,13 +17,13 @@ from vk_api.exceptions import ApiError
 # НАСТРОЙКИ
 # ============================================================
 
-GROUP_ID = 243628003
-OWNER_ID = 1076312001
+GROUP_ID = 244523514
+OWNER_ID = 811379721
 
-VK_TOKEN = "vk1.a.fktEs0rFCQShYAGMGtXJIaTIiSXjgbBKqPX4073tL4hRfkYGr-THiFQgndkxzWoigCD5NQAYWqniDwl4dEutUdnjiZIkOgsEaCGD4ufBolFYxtUjpxa9dQh0PPIboDfgiVED_7EsOxcXZ5FlxSYTfs4_qEyHY-FSEmvNahK5mJP2ByWF41keOiTNgdBYuQQ1A8ynUKnu6k58chK3vccyKw"
+VK_TOKEN = "vk1.a.AyzFzNdizQpJWIoMstgdaQqmro9hmW9XWANm_BWKPGFpR_QhtSjiZK4iPBsbPYYXmpl2wd6AQVivcDOCDaICTTNqV19DK0ByqiDK2wLZchVyUSUQvwn7ac41NpkLVfeKqpwqXO5_bmMU_3IA0Md4rVBTp2XEIQSuCMNOp0Mi7G80600tjrGf9WHRIeT7ohGVvMjNrIxGKTVc99cclJXuyg"
 VK_SECRET = os.environ.get("VK_SECRET", "")  # необязательно: secret_key из Callback API
 
-CONFIRMATION_CODE = "4ab671d1"
+CONFIRMATION_CODE = "661ac4ca"
 
 DEFAULT_INTERVAL = 180
 MIN_INTERVAL = 30
