@@ -18,7 +18,7 @@ from vk_api.exceptions import ApiError
 # ============================================================
 
 GROUP_ID = 244523514
-OWNER_ID = 811379721
+OWNER_ID = 835657241
 
 VK_TOKEN = "vk1.a.AyzFzNdizQpJWIoMstgdaQqmro9hmW9XWANm_BWKPGFpR_QhtSjiZK4iPBsbPYYXmpl2wd6AQVivcDOCDaICTTNqV19DK0ByqiDK2wLZchVyUSUQvwn7ac41NpkLVfeKqpwqXO5_bmMU_3IA0Md4rVBTp2XEIQSuCMNOp0Mi7G80600tjrGf9WHRIeT7ohGVvMjNrIxGKTVc99cclJXuyg"
 VK_SECRET = os.environ.get("VK_SECRET", "")  # необязательно: secret_key из Callback API
